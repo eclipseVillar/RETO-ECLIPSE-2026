@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Reto del Eclipse</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="estrellas"></div>
+    <div id="halo-eclipse"></div>
+
+    <div class="contenedor">
+
+        <div class="logo">
+            <img
+                src="img/logo.svg"
+                alt="Logo del Reto del Eclipse">
+        </div>
+
+        <h1>Reto del Eclipse</h1>
+
+        <h2>Villar del Arzobispo</h2>
+
+        <p class="descripcion">
+            Pon a prueba tus conocimientos antes de mirar al cielo.
+        </p>
+
+        <input
+            type="text"
+            id="nombre"
+            placeholder="Escribe tu nombre">
+
+        <button id="btnComenzar">
+            Comenzar
+        </button>
+
+    </div>
+    <div class="contenedor" id="pantallaInstrucciones" style="display:none;">
+
+    <h1>📜 Instrucciones</h1>
+
+    <p class="descripcion">
+
+        Responderás 10 preguntas aleatorias.<br><br>
+
+        ⏱ El tiempo cuenta mientras respondes la pregunta.<br><br>
+
+        💡 Después de cada respuesta descubrirás una curiosidad.<br><br>
+
+        ¡Intenta entrar en el Top 10!
+
+    </p>
+
+    <button id="btnEmpezar">
+
+    🚀 Empezar el reto
+
+</button>
+
+</div>
+<!-- PANTALLA DEL JUEGO -->
+<div class="contenedor" id="pantallaJuego" style="display:none;">
+    <p id="contadorPregunta"></p>
+
+    <div class="barra">
+        <div class="progreso"></div>
+    </div>
+
+    <div id="cronometro">
+        ⏱️ 00:00
+    </div>
+
+    <h1 id="pregunta">
+        Cargando...
+    </h1>
+
+    <button class="respuesta"></button>
+    <button class="respuesta"></button>
+    <button class="respuesta"></button>
+    <button class="respuesta"></button>
+
+</div>
+<div class="contenedor" id="pantallaRespuesta" style="display:none;">
+
+    <h2 id="textoRespuesta"></h2>
+
+    <button id="btnRespuestaContinuar">
+        Continuar
+    </button>
+
+</div>
+
+<!-- PANTALLA CURIOSIDAD -->
+<div class="contenedor" id="pantallaCuriosidad" style="display:none;">
+
+    <h1>🌞 ¿Sabías que...?</h1>
+
+    <p class="descripcion">
+        Aquí aparecerá una curiosidad del eclipse.
+    </p>
+
+    <button id="btnSiguiente">
+    Siguiente pregunta
+</button>
+
+</div>
+
+<!-- PANTALLA RESULTADO -->
+<div class="contenedor" id="pantallaResultado" style="display:none;">
+
+    <h1>🎉 Resultado</h1>
+
+    <p class="descripcion">
+
+        8 / 10<br><br>
+
+        ⏱ 2:18<br><br>
+
+        ⭐ Astrónoma del Eclipse
+
+    </p>
+
+    <button id="btnRanking">
+    Ver clasificación
+</button>
+
+</div>
+
+<!-- PANTALLA RANKING -->
+<div class="contenedor contenedor-ranking" id="pantallaRanking" style="display:none;">
+
+    <h1>🏆 Clasificación</h1>
+
+    <div id="ranking"></div>
+
+    <button>
+        Volver al inicio
+    </button>
+
+</div>
+
+<script src="js/preguntas.js"></script>
+<script type="module" src="js/app.js"></script>
+
+</body>
+
+</html>

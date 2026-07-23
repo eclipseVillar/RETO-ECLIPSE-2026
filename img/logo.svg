@@ -1,0 +1,21 @@
+<svg width="300" height="300" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+
+    <!-- Fondo transparente -->
+
+    <!-- Halo del Sol -->
+    <circle cx="150" cy="150" r="70"
+            fill="none"
+            stroke="#F4B400"
+            stroke-width="10"/>
+
+    <!-- Luna -->
+    <circle cx="165" cy="150" r="65"
+            fill="#08111E"/>
+
+    <!-- Estrellas -->
+    <circle cx="60" cy="70" r="2" fill="white"/>
+    <circle cx="240" cy="90" r="2" fill="white"/>
+    <circle cx="85" cy="230" r="2" fill="white"/>
+    <circle cx="235" cy="220" r="2" fill="white"/>
+
+</svg>
